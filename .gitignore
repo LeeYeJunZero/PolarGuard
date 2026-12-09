@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+settings.json
+token_game.json
+players.json
+backups/
+output/
+privacy-public-page-review-*.md
